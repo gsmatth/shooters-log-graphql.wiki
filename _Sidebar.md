@@ -1,7 +1,7 @@
-# Introduction
-# Dev Env Set-Up
-## Mongo
-## Express
-## ExpressQL
-# Architecture
+# # Introduction
+# # Dev Env Set-Up
+* ### Mongo
+* ### Express
+* ### ExpressQL
+## # Architecture
 
