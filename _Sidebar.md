@@ -1,8 +1,8 @@
-* * # Introduction
-# Dev Env Set-Up
-# GraphQL
-* ## Query
-* ## Mutation
-* ## Type
+## Introduction
+## Dev Env Set-Up
+## GraphQL
+* ### Query
+* ### Mutation
+* ### Type
 
 
